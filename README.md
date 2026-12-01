@@ -48,12 +48,20 @@ Pick the tool you use. Each option takes a few minutes.
 1. Download [`prompt-distill.zip`](dist/prompt-distill.zip) (on that page, click the download
    button). Don't unzip it. *Safari unzipped it for you?* Right-click the `prompt-distill`
    folder, choose **Compress**, and use that zip.
-2. In Claude, open **Customize -> Skills**, click **+** and upload the zip. Skills need code
-   execution switched on under **Settings -> Capabilities**.
+2. In Claude, open **Settings -> Capabilities** and switch on **Code execution and file
+   creation** (skills need it). In the **Skills** section on that page (or under
+   **Customize -> Skills**), click **+** or **Upload skill** and choose the zip.
 3. Make sure the skill is toggled on.
 
-Claude usually picks the skill up by itself on long, rambling messages. To be sure, start your
-message with "use prompt-distill".
+Claude decides by itself when to use a skill. It usually picks this one up on long, rambling
+messages, but on a short message it often just answers directly: your corrections are
+applied, but you don't see the "How I read this" brief. To force it, start your message with
+"use prompt-distill".
+
+**Tip: want the brief every time?** Keep the skill on, and also paste the text from
+[`custom-instructions.md`](custom-instructions.md) into **Settings -> Profile** (the personal
+preferences field). Those preferences apply to every message, so the brief shows up whenever
+you correct yourself, without waiting for Claude to choose the skill.
 
 Skills are available on Claude's paid plans; on a Team or Enterprise plan an admin may need to
 allow custom skills. Can't use skills? Use the
